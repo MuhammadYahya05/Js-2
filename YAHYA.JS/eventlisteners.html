@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event listeners</title>
+    
+</head>
+<style>
+    #header{
+        background-color: green;
+    }
+</style>
+<body>
+        <h1 class="abc" id="header">
+                Hello World
+        </h1> 
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur iusto eum officia exercitationem provident, sint, maxime, numquam sed dolores voluptatum officiis aliquid? Nulla, excepturi laudantium. Voluptates atque expedita porro aperiam, quasi suscipit perferendis consequuntur debitis alias saepe. Beatae atque libero aspernatur harum, aperiam eligendi soluta est quibusdam nulla enim natus.
+        </p>
+</body>
+
+<!-- script tag -->
+<script>
+        // document.getElementById("header").onmouseleave = xyz;
+        document.getElementById("header").addEventListener("mouseenter",xyz)
+        
+
+        document.getElementById("header").addEventListener("click",function () {
+            // document.getElementById("header").style.border = "5px solid red";
+            document.getElementById("header").style.fontFamily = "Helvetica";
+            this.style.border = "5px solid red";
+        })
+
+        function xyz() {
+            document.getElementById("header").style.background = "yellow";
+        }
+</script>
+<!-- script tag -->
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multidimension array</title>
+    <script>
+        var ary = [
+            ["yahya",18,"inter","male"],
+            ["zakaria",16,"matric","male"],
+            ["ismail",12,"six","male"],
+            ["alishba",12,"bba","female"]
+        ]
+
+
+        document.write ( "Record Of Length : "  +  ary.length);
+
+        document.write("<br>");
+        document.write("<br>");
+        
+        document.write("<table border='3px' cellspacing='5' cellpadding='5'>");
+
+        for(a=0; a  < ary.length; a++){
+              document.write("<tr>");
+            for(b=0; b < ary[a].length; b++){
+                   document.write( "<td>" +ary[a][b] + "</td>");
+            }
+              document.write("</tr>");
+        }
+
+              document.write("</table>");
+
+
+            //   .length is a function in js which is used to know the total length of all the record which is entered by the user.
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

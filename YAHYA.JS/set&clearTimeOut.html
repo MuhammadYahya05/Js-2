@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>set&clear timeout</title>
+    <style>
+        #test{
+            width: 150px;
+            height: 150px;
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <div id="test"></div>
+
+    <br>
+
+    <button onclick="stopfunction();">Stop Animation</button>
+
+    <script>
+        // Co-pilot
+        var id = setTimeout(anim, 3000);
+        var stopped = false;
+
+        function anim() {
+            if (!stopped) {
+                var target = document.getElementById("test");
+                target.style.width = '500px';
+                target.style.height = '500px';
+            } else {
+                // Animation was stopped
+                // You can add code here if needed
+            }
+        }
+
+        function stopfunction() {
+            if (id) {
+                clearTimeout(id);
+                stopped = true;
+            } else {
+                // Timeout already cleared
+                // You can add code here if needed
+            }
+        }
+
+
+        
+        // MINE
+
+        function anim() {
+            var target = document.getElementById("test");
+            target.style.width = '500px'
+            target.style.height = '500px'
+        }
+
+        function stopfunction() {
+            clearTimeout(id);
+        }
+    </script>
+
+</body>
+</html>

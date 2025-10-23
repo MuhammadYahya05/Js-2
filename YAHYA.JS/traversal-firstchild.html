@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>child element</title>
+</head>
+<style>
+    #outer {
+        background: lightgreen;
+        padding: 10px;
+        /* width: max-content; shrink to fit children */
+    }
+
+  #inner {
+    display: flex; /* makes children appear in a row */
+    background: lightblue;
+  }
+
+  #inner div {
+    border: 2px solid black;
+    background-color: aliceblue;
+    margin: 5px;
+    padding: 50px;
+  }
+</style>
+<body>
+
+     <div id="outer">
+        <h2>Outer</h2>
+        <div id="inner">
+            <h2>Inner</h2>
+            <div>A</div>
+            <div>B</div>
+            <div id="child-c">C</div>
+            <div>D</div>
+            <div>E</div>
+        </div>
+    </div>
+
+
+
+
+     <script>
+
+      // document.getElementById("inner").firstElementChild.style.backgroundColor = "yellow";
+      // var a = document.getElementById("inner").firstElementChild.innerHTML; 
+
+
+
+        // document.getElementById("inner").firstElementChild;
+        // var a = document.getElementById("inner").style.border = "5px solid yellow";
+
+
+
+
+        var a = document.getElementById("inner").lastElementChild.style.backgroundColor = "red";
+        document.getElementById("inner").lastElementChild;
+
+
+      console.log(a);
+
+    </script>
+
+</body>
+</html>

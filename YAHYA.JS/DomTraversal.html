@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Traversal</title>
+   
+</head>
+
+<style>
+    #outer {
+        background: lightgreen;
+        padding: 10px;
+        /* width: max-content; shrink to fit children */
+    }
+
+  #inner {
+    display: flex; /* makes children appear in a row */
+    background: lightblue;
+  }
+
+  #inner div {
+    border: 2px solid black;
+    background-color: aliceblue;
+    margin: 5px;
+    padding: 50px;
+  }
+</style>
+<body>
+    <div id="outer">
+        <h2>Outer</h2>
+        <div id="inner">
+            <h2>Inner</h2>
+            <div>A</div>
+            <div>B</div>
+            <div id="child-c">C</div>
+            <div>D</div>
+            <div>E</div>
+        </div>
+    </div>
+
+
+
+
+
+     <script>
+        // parent element will give the element which is the parent of the specified element.
+
+        var a = document.getElementById("inner").parentElement;
+        // var a = document.getElementById("outer").parentElement;
+        document.getElementById("inner").parentElement.style.background = "red";
+        // document.getElementById("child-c").parentElement.style.background = "purple";
+        console.log(a);
+
+
+    </script>
+
+</body>
+</html>

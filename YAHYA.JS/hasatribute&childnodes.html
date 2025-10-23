@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hasAtribute&ChildNodes</title>
+    <style>
+        #test{
+            background-color: burlywood;
+            width: 950px;
+            position: relative;
+            margin-left: 140px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- <div id="test" class=""></div>     HasChildNode(); -->
+    <div id="test" class="">
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Animi sunt veniam placeat, molestiae at eligendi esse incidunt, aperiam facilis doloribus voluptatem error excepturi fuga earum.</p>
+        <h1>
+            hello world
+        </h1>
+    </div>
+
+
+
+
+    <script>
+        // hasAtribute();
+
+        // var value = document.getElementById("test");
+        // var target = value.hasAttribute("class");
+        // console.log(target);
+
+        // hasAtribute(); method will check the if there is any atribute exists just write the name if exists it will print true if not it will print false.Parameter Needed.
+
+        // hasAtribute();
+
+
+
+
+
+        // haschildenode();
+
+         var value = document.getElementById("test");
+        var target = value.hasChildNodes();
+        console.log(target);
+
+        // this atribute will check if there is any childnode exists even a singal space and enter it will print true if its empty no spaces no enters or no element or divs tags it will print false.No parameter needed.
+
+
+        // haschildenode();
+
+    </script>
+</body>
+</html>

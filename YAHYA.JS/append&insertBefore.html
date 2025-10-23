@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>append&insertBefore</title>
+    <style>
+        #test{
+            background-color: rgb(189, 189, 46);
+            height: 300px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <h1>
+        HELLO WORLD
+    </h1>
+
+
+    <div id="test">
+        <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim ex quidem quas maxime quod corporis sit praesentium perferendis dignissimos dolorum numquam iure nostrum iste rem dolorem quasi porro doloremque, modi quo. Magni, voluptatum ipsam perspiciatis odit ad ut. Laborum error quibusdam eos, magnam aliquid quidem voluptatem qui! Sed, quo quis.
+        </p>
+        <h3>
+            yahu baba
+        </h3>
+    </div>
+
+
+
+    <script>
+        var newElement = document.createElement("h3");
+
+         var newText = document.createTextNode("we did this with the help of DOM of javascript and return it to html with the help of append.child method it will always appaers on last of it... with the help of insertbefore method it will come on top or where i want it...");
+
+         newElement.appendChild(newText);
+
+        //  document.getElementById("test").appendChild(newElement);
+         
+         var target = document.getElementById("test");
+         target.insertBefore(newElement,target.childNodes[0]);
+
+    </script>
+</body>
+</html>

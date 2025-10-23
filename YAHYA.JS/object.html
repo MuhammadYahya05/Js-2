@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+    <script>
+
+        // this.  is used to like who is the owner of object and which is the owner variable set by name to call the variable or owner this is for this. is used.
+
+        // In object if functions are used they are called method.
+
+
+        var a = {
+            fname : 'yahya',
+            lname : 'aliakbar',
+            age : 18, 
+            email : 'yahyasomroo.05@gmail.com',
+            favMov : ['sultan','cricket','football'],
+            living : {
+                'city' : 'karachi',
+                'country' : 'pakistan'
+            },
+            salary : function () {
+                return 15000;
+            },
+            fullName : function () {
+                return this.fname + " " + this.lname;
+            }
+        }
+
+        // console.log(a);
+        // document.write(a.favMov[0]);
+        // document.write(a.salary());
+        // document.write(a.fullName());
+        document.write(a.living.city);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mapfunction</title>
+    <script>
+        // var a = [1,2,4,6,8];
+        var a = [
+            {fname : "muhammad" , lname : "yahya"},
+            {fname : "muhammad" , lname : "zakaria"},
+            {fname : "muhammad" , lname : "ismail"}
+        ];
+
+        // var b = a.map(xyz);
+        // function xyz(key) {
+        //     return key * 11;
+        // }
+
+        var b = a.map(key);
+        function key(value) {
+            return value.fname + " " + value.lname + "<br>"
+        }
+
+        document.write(b);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

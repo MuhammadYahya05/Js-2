@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>insertadjacentelement&html</title>
+    <style>
+        #test{
+            background-color: rgb(236, 236, 100);
+        }
+    </style>
+</head>
+<body>
+    <div id="test">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius accusamus perspiciatis sequi velit numquam eaque, modi iure dignissimos ex non soluta provident minus nostrum aliquid sed voluptates, dolorem repellendus aspernatur assumenda. Nisi mollitia earum nulla, laborum accusamus aliquid enim facere libero officiis illum! Eligendi doloribus nostrum, doloremque molestias illum corporis veniam. Eos molestias esse numquam itaque accusamus consequuntur earum rerum veritatis quo officiis neque ut ad corporis, quibusdam illum.
+        </p>
+    </div>
+
+
+
+    <script>
+        // var newElement = document.createElement("h2");
+        // var newText = document.createTextNode("this is heading num 2:-");
+
+        // newElement.appendChild(newText);
+
+        var target = document.getElementById("test");
+
+        var newElement = "<h2>this is is heading num 2:-</h2>";
+
+        target.insertAdjacentHTML("afterbegin",newElement);
+
+    </script>
+</body>
+</html>

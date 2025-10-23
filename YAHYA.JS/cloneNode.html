@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cloneNode</title>
+</head>
+<body>
+    
+
+    <ul id="list-1">
+        <li class="abc">orange</li>
+        <li>banana</li>
+        <li>watermelon</li>
+        <li>graphes</li>
+    </ul>
+
+    <!-- <img alt="Trending Pro Image" width="200px" height="150px" loading="lazy" class="w-full h-auto object-contain max-w-full" src="https://d1unuvan7ts7ur.cloudfront.net//800x0/filters:strip_exif()/user_34997/photo_12080825"> -->
+
+
+    <!-- <ul id="list-2">
+        <li>radhes</li>
+        <li>cucumber</li>
+    </ul> -->
+
+    <div id="test"></div>
+
+
+
+
+
+    <script>
+        var target = document.getElementById("list-1").children[0,1,2,3];
+        // cloneNode(); is used to copy any variable, div, element, headings each N every thing will be copy and paste with the help of clone method.
+        var copyelement = target.cloneNode(true);
+        // bydefault the value is false and didnot print its inner value when we write true then it will print its all value and atribute...
+        
+        console.log(copyelement);
+
+        document.getElementById("test").appendChild(copyelement);
+
+    </script>
+</body>
+</html>

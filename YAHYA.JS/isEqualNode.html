@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IsEqualNode</title>
+</head>
+<body>
+    <ul id="list-1">
+        <li class="abc">orange</li>
+        <li>apple</li>
+        <li>banana</li>
+        <li>watermelon</li>
+    </ul>
+
+    <ul id="list-2">
+        <li>apple</li>
+        <li>watermelon</li> 
+        <li>banana</li>
+        <li class="abc">orange</li>
+    </ul>
+
+    <script>
+        var target1 = document.getElementById("list-1").firstElementChild;
+        // var target2 = document.getElementById("list-2").children[3];
+        var target2 = document.getElementById("list-2").lastElementChild;
+
+        var compare = target1.isEqualNode(target2);
+        console.log(compare);
+
+        // isequalnode(); is used to comapre that the value, innertext, innerhtml, attribite, attribute values have to be same then it will print true and if any one of them is not fine it will print false.
+
+
+    </script>
+</body>
+</html>
